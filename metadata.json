@@ -1,0 +1,6 @@
+{
+  "name": "SQL Query Generator",
+  "description": "Natural language to SQL studio with live schema introspection, multi-dialect support, validation and self-correction, semantic glossary, few-shot retrieval, and read-only RBAC governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
